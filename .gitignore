@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+client/dist/
+shared/dist/
+shared/tsconfig.tsbuildinfo
+
+# Database
+server/data/
+*.db
+
+# Environment
+server/.env
+.env
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

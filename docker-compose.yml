@@ -1,0 +1,19 @@
+services:
+  app:
+    build: .
+    container_name: rain-city-necropolis
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - JWT_SECRET=change-me-to-a-random-secret
+      - DATABASE_URL=postgresql://postgres.ggzkjgydskzhkixrrxis:Wx%26E9%40%40a%24%40%25wN%255@aws-1-ap-south-1.pooler.supabase.com:6543/postgres
+      - CORS_ORIGIN=*
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s

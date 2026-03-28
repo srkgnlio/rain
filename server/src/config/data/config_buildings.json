@@ -1,0 +1,44 @@
+{
+  "control_room": {
+    "name": "主控室",
+    "max_level": 0,
+    "levels": {
+      "1": { "erosion_recovery_per_min": 1.0, "upgrade_cost": { "ling_coins": 0 } },
+      "2": { "erosion_recovery_per_min": 1.5, "upgrade_cost": { "ling_coins": 500 } },
+      "3": { "erosion_recovery_per_min": 2.0, "upgrade_cost": { "ling_coins": 1500 } }
+    }
+  },
+  "warehouse": {
+    "name": "仓库",
+    "max_level": 0,
+    "levels": {
+      "1": { "afk_buffer_hours": 8, "upgrade_cost": { "ling_coins": 0 } },
+      "2": { "afk_buffer_hours": 12, "upgrade_cost": { "ling_coins": 500 } },
+      "3": { "afk_buffer_hours": 24, "upgrade_cost": { "ling_coins": 1500 } }
+    }
+  },
+  "training_room": {
+    "name": "训练室",
+    "max_level": 0,
+    "levels": {
+      "1": { "idle_exp_per_hour": 10, "upgrade_cost": { "ling_coins": 0 } },
+      "2": { "idle_exp_per_hour": 20, "upgrade_cost": { "ling_coins": 500 } }
+    }
+  },
+  "alchemy_lab": {
+    "name": "炼金台",
+    "max_level": 0,
+    "levels": {
+      "1": { "recipes_unlocked": [], "upgrade_cost": { "ling_coins": 0 } },
+      "2": { "recipes_unlocked": ["basic_refine"], "upgrade_cost": { "ling_coins": 500 } }
+    }
+  },
+  "research_lab": {
+    "name": "研究室",
+    "max_level": 0,
+    "levels": {
+      "1": { "enhance_max_level": 5, "upgrade_cost": { "ling_coins": 0 } },
+      "2": { "enhance_max_level": 10, "upgrade_cost": { "ling_coins": 500 } }
+    }
+  }
+}

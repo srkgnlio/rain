@@ -1,0 +1,38 @@
+{
+  "safe": {
+    "name": "安全",
+    "min_percent": 0,
+    "max_percent": 49,
+    "debuff_multiplier": 1.0,
+    "can_fight": true,
+    "can_proceed": true,
+    "pause_afk": false
+  },
+  "danger": {
+    "name": "危险",
+    "min_percent": 50,
+    "max_percent": 69,
+    "debuff_multiplier": 0.9,
+    "can_fight": true,
+    "can_proceed": true,
+    "pause_afk": false
+  },
+  "entangled": {
+    "name": "缠身",
+    "min_percent": 70,
+    "max_percent": 89,
+    "debuff_multiplier_min": 0.75,
+    "debuff_multiplier_max": 0.01,
+    "can_fight": true,
+    "can_proceed": false,
+    "pause_afk": false
+  },
+  "soul_shatter": {
+    "name": "魂殇",
+    "min_percent": 90,
+    "max_percent": 100,
+    "can_fight": false,
+    "can_proceed": false,
+    "pause_afk": true
+  }
+}

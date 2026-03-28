@@ -1,0 +1,26 @@
+{
+  "char_1001": {
+    "name": "林夜",
+    "rarity": "SR",
+    "type": "攻击型",
+    "base_hp": 100,
+    "base_atk": 50,
+    "base_def": 30,
+    "growth_hp": 10.0,
+    "growth_atk": 5.0,
+    "growth_def": 3.0,
+    "description": "灵异调查员，擅长近战"
+  },
+  "char_1002": {
+    "name": "苏雨",
+    "rarity": "R",
+    "type": "防御型",
+    "base_hp": 120,
+    "base_atk": 30,
+    "base_def": 50,
+    "growth_hp": 12.0,
+    "growth_atk": 3.0,
+    "growth_def": 5.0,
+    "description": "防御型调查员，擅长守护"
+  }
+}

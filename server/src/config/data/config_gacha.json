@@ -1,0 +1,27 @@
+{
+  "rarity_weights": {
+    "R": 60,
+    "SR": 30,
+    "SSR": 8,
+    "UR": 2
+  },
+  "pools": {
+    "standard": {
+      "name": "标准卡池",
+      "type": "permanent",
+      "cost_item": "item_normal_gacha_ticket",
+      "cost_amount": 1,
+      "available_characters": ["char_1001", "char_1002"]
+    },
+    "newbie": {
+      "name": "新手卡池",
+      "type": "limited_pulls",
+      "max_pulls": 20,
+      "pity_at": 20,
+      "pity_min_rarity": "SSR",
+      "cost_item": "item_normal_gacha_ticket",
+      "cost_amount": 1,
+      "available_characters": ["char_1001", "char_1002"]
+    }
+  }
+}

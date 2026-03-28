@@ -1,0 +1,22 @@
+{
+  "chapter_1": {
+    "name": "雨幕初探",
+    "chapter_coefficient": 1.0,
+    "base_ling_coins_per_sec": 1,
+    "base_yi_gan_per_sec": 1,
+    "stages": {
+      "1": { "difficulty": 10, "base_success_rate": 0.8, "rewards": { "ling_coins": 50 } },
+      "50": { "difficulty": 50, "base_success_rate": 0.5, "rewards": { "ling_coins": 200 } },
+      "100_boss": { "difficulty": 100, "base_success_rate": 0.3, "rewards": { "ling_coins": 500 }, "unlocks_next_chapter": "chapter_2" }
+    }
+  },
+  "chapter_2": {
+    "name": "墓城深处",
+    "chapter_coefficient": 1.5,
+    "base_ling_coins_per_sec": 2,
+    "base_yi_gan_per_sec": 1,
+    "stages": {
+      "1": { "difficulty": 120, "base_success_rate": 0.7, "rewards": { "ling_coins": 100 } }
+    }
+  }
+}

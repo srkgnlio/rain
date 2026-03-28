@@ -1,0 +1,5 @@
+{
+  "base_recovery_per_min": 1.0,
+  "new_character_max_erosion_bonus": 5,
+  "first_breakthrough_max_erosion_bonus": 5
+}

@@ -1,0 +1,260 @@
+{
+  "_说明": "《雨中墓城》游戏数值配置模板 - 所有待填充数值标记为 0 或 TODO，请根据游戏平衡需求修改",
+
+  "config_erosion_tiers": {
+    "_说明": "侵蚀档位配置，min/max 为侵蚀上限的百分比",
+    "safe": {
+      "name": "安全",
+      "min_percent": 0,
+      "max_percent": 49,
+      "debuff_multiplier": 1.0,
+      "can_fight": true,
+      "can_proceed": true,
+      "pause_afk": false
+    },
+    "danger": {
+      "name": "危险",
+      "min_percent": 50,
+      "max_percent": 69,
+      "debuff_multiplier": 0.9,
+      "can_fight": true,
+      "can_proceed": true,
+      "pause_afk": false
+    },
+    "entangled": {
+      "name": "缠身",
+      "min_percent": 70,
+      "max_percent": 89,
+      "debuff_multiplier_min": 0.75,
+      "debuff_multiplier_max": 0.01,
+      "_说明": "渐进式减益：70%时为-25%（0.75），89%时为-99%（0.01），线性插值",
+      "can_fight": true,
+      "can_proceed": false,
+      "pause_afk": false
+    },
+    "soul_shatter": {
+      "name": "魂殇",
+      "min_percent": 90,
+      "max_percent": 100,
+      "can_fight": false,
+      "can_proceed": false,
+      "pause_afk": true
+    }
+  },
+
+  "config_characters": {
+    "_说明": "角色模板，每个角色的基础属性和成长系数",
+    "char_1001": {
+      "name": "TODO_角色名称",
+      "rarity": "SR",
+      "type": "攻击型",
+      "base_hp": 0,
+      "base_atk": 0,
+      "base_def": 0,
+      "growth_hp": 0.0,
+      "growth_atk": 0.0,
+      "growth_def": 0.0,
+      "description": "TODO_角色描述"
+    },
+    "char_1002": {
+      "name": "TODO_角色名称",
+      "rarity": "R",
+      "type": "防御型",
+      "base_hp": 0,
+      "base_atk": 0,
+      "base_def": 0,
+      "growth_hp": 0.0,
+      "growth_atk": 0.0,
+      "growth_def": 0.0,
+      "description": "TODO_角色描述"
+    }
+  },
+
+  "config_chapters": {
+    "_说明": "章节配置，包含挂机收益系数和关卡难度",
+    "chapter_1": {
+      "name": "TODO_章节名称",
+      "chapter_coefficient": 1.0,
+      "base_ling_coins_per_sec": 0,
+      "base_yi_gan_per_sec": 0,
+      "stages": {
+        "1": { "difficulty": 0, "base_success_rate": 0.0, "rewards": { "ling_coins": 0 } },
+        "50": { "difficulty": 0, "base_success_rate": 0.0, "rewards": { "ling_coins": 0 } },
+        "100_boss": { "difficulty": 0, "base_success_rate": 0.0, "rewards": { "ling_coins": 0 }, "unlocks_next_chapter": "chapter_2" }
+      }
+    },
+    "chapter_2": {
+      "name": "TODO_章节名称",
+      "chapter_coefficient": 0.0,
+      "base_ling_coins_per_sec": 0,
+      "base_yi_gan_per_sec": 0,
+      "stages": {}
+    }
+  },
+
+  "config_buildings": {
+    "_说明": "庇护所建筑升级配置",
+    "control_room": {
+      "name": "主控室",
+      "max_level": 0,
+      "levels": {
+        "1": { "erosion_recovery_per_min": 1.0, "upgrade_cost": { "ling_coins": 0 } },
+        "2": { "erosion_recovery_per_min": 0.0, "upgrade_cost": { "ling_coins": 0 } },
+        "3": { "erosion_recovery_per_min": 0.0, "upgrade_cost": { "ling_coins": 0 } }
+      }
+    },
+    "warehouse": {
+      "name": "仓库",
+      "max_level": 0,
+      "levels": {
+        "1": { "afk_buffer_hours": 8, "upgrade_cost": { "ling_coins": 0 } },
+        "2": { "afk_buffer_hours": 0, "upgrade_cost": { "ling_coins": 0 } },
+        "3": { "afk_buffer_hours": 0, "upgrade_cost": { "ling_coins": 0 } }
+      }
+    },
+    "training_room": {
+      "name": "训练室",
+      "max_level": 0,
+      "levels": {
+        "1": { "idle_exp_per_hour": 0, "upgrade_cost": { "ling_coins": 0 } },
+        "2": { "idle_exp_per_hour": 0, "upgrade_cost": { "ling_coins": 0 } }
+      }
+    },
+    "alchemy_lab": {
+      "name": "炼金台",
+      "max_level": 0,
+      "levels": {
+        "1": { "recipes_unlocked": [], "upgrade_cost": { "ling_coins": 0 } },
+        "2": { "recipes_unlocked": [], "upgrade_cost": { "ling_coins": 0 } }
+      }
+    },
+    "research_lab": {
+      "name": "研究室",
+      "max_level": 0,
+      "levels": {
+        "1": { "enhance_max_level": 0, "upgrade_cost": { "ling_coins": 0 } },
+        "2": { "enhance_max_level": 0, "upgrade_cost": { "ling_coins": 0 } }
+      }
+    }
+  },
+
+  "config_character_progression": {
+    "_说明": "角色升级和突破消耗配置",
+    "level_up_costs": {
+      "_说明": "每级消耗 = base + level * per_level_increment",
+      "R":   { "yi_gan_base": 0, "yi_gan_per_level": 0, "ling_coin_base": 0, "ling_coin_per_level": 0 },
+      "SR":  { "yi_gan_base": 0, "yi_gan_per_level": 0, "ling_coin_base": 0, "ling_coin_per_level": 0 },
+      "SSR": { "yi_gan_base": 0, "yi_gan_per_level": 0, "ling_coin_base": 0, "ling_coin_per_level": 0 },
+      "UR":  { "yi_gan_base": 0, "yi_gan_per_level": 0, "ling_coin_base": 0, "ling_coin_per_level": 0 }
+    },
+    "breakthrough_costs": {
+      "to_tongan": {
+        "_说明": "凡躯→通感，需达到40级",
+        "required_level": 40,
+        "cost": {
+          "ling_coins": 0,
+          "item_breakthrough_material_tier1": 0
+        }
+      },
+      "to_immortal": {
+        "_说明": "通感→不朽，需达到60级",
+        "required_level": 60,
+        "cost": {
+          "ling_coins": 0,
+          "item_breakthrough_material_tier2": 0
+        }
+      }
+    },
+    "level_caps": {
+      "fanqu": 40,
+      "tongan": 60,
+      "immortal": 100
+    }
+  },
+
+  "config_items": {
+    "_说明": "物品模板",
+    "item_ling_coin": { "name": "灵币", "category": "资源", "stackable": true },
+    "item_yi_gan": { "name": "异感", "category": "资源", "stackable": true },
+    "item_breakthrough_material_tier1": { "name": "凡尘残片", "category": "资源", "stackable": true },
+    "item_breakthrough_material_tier2": { "name": "TODO_高级突破材料", "category": "资源", "stackable": true },
+    "item_normal_gacha_ticket": { "name": "普通招募券", "category": "贵重品", "stackable": true },
+    "item_token_R": { "name": "R级信物", "category": "信物", "stackable": true },
+    "item_token_SR": { "name": "SR级信物", "category": "信物", "stackable": true },
+    "item_token_SSR": { "name": "SSR级信物", "category": "信物", "stackable": true },
+    "item_token_UR": { "name": "UR级信物", "category": "信物", "stackable": true }
+  },
+
+  "config_gacha": {
+    "_说明": "抽卡概率和卡池配置",
+    "rarity_weights": {
+      "R": 60,
+      "SR": 30,
+      "SSR": 8,
+      "UR": 2
+    },
+    "pools": {
+      "standard": {
+        "name": "标准卡池",
+        "type": "permanent",
+        "cost_item": "item_normal_gacha_ticket",
+        "cost_amount": 1,
+        "available_characters": ["char_1001", "char_1002"]
+      },
+      "newbie": {
+        "name": "新手卡池",
+        "type": "limited_pulls",
+        "max_pulls": 20,
+        "pity_at": 20,
+        "pity_min_rarity": "SSR",
+        "cost_item": "item_normal_gacha_ticket",
+        "cost_amount": 1,
+        "available_characters": ["char_1001", "char_1002"]
+      }
+    }
+  },
+
+  "config_startup_rewards": {
+    "_说明": "新手注册初始奖励",
+    "initial_erosion": 0,
+    "initial_max_erosion": 100,
+    "initial_ling_coins": 0,
+    "initial_yi_gan": 0,
+    "initial_chapter": 1,
+    "initial_stage": 1,
+    "initial_character": "char_1001",
+    "initial_items": [
+      { "item_id": "item_normal_gacha_ticket", "quantity": 10 }
+    ],
+    "initial_building_levels": {
+      "control_room": 1,
+      "warehouse": 1,
+      "training_room": 1,
+      "alchemy_lab": 1,
+      "research_lab": 1
+    }
+  },
+
+  "config_combat": {
+    "_说明": "战斗检定相关参数",
+    "base_success_rate": 0.0,
+    "max_success_rate": 0.95,
+    "min_success_rate": 0.0,
+    "attribute_difficulty_divisor": 100,
+    "erosion_per_challenge": 1,
+    "rarity_coefficient": {
+      "_说明": "稀有度对总属性的加成系数",
+      "R": 1.0,
+      "SR": 0.0,
+      "SSR": 0.0,
+      "UR": 0.0
+    }
+  },
+
+  "config_erosion_recovery": {
+    "_说明": "侵蚀值回复相关参数",
+    "base_recovery_per_min": 1.0,
+    "new_character_max_erosion_bonus": 5,
+    "first_breakthrough_max_erosion_bonus": 5
+  }
+}

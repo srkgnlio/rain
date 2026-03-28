@@ -1,0 +1,29 @@
+{
+  "level_up_costs": {
+    "R":   { "yi_gan_base": 0, "yi_gan_per_level": 0, "ling_coin_base": 0, "ling_coin_per_level": 0 },
+    "SR":  { "yi_gan_base": 0, "yi_gan_per_level": 0, "ling_coin_base": 0, "ling_coin_per_level": 0 },
+    "SSR": { "yi_gan_base": 0, "yi_gan_per_level": 0, "ling_coin_base": 0, "ling_coin_per_level": 0 },
+    "UR":  { "yi_gan_base": 0, "yi_gan_per_level": 0, "ling_coin_base": 0, "ling_coin_per_level": 0 }
+  },
+  "breakthrough_costs": {
+    "to_tongan": {
+      "required_level": 40,
+      "cost": {
+        "ling_coins": 0,
+        "item_breakthrough_material_tier1": 0
+      }
+    },
+    "to_immortal": {
+      "required_level": 60,
+      "cost": {
+        "ling_coins": 0,
+        "item_breakthrough_material_tier2": 0
+      }
+    }
+  },
+  "level_caps": {
+    "fanqu": 40,
+    "tongan": 60,
+    "immortal": 100
+  }
+}

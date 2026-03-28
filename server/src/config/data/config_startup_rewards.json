@@ -1,0 +1,19 @@
+{
+  "initial_erosion": 0,
+  "initial_max_erosion": 100,
+  "initial_ling_coins": 0,
+  "initial_yi_gan": 0,
+  "initial_chapter": 1,
+  "initial_stage": 1,
+  "initial_character": "char_1001",
+  "initial_items": [
+    { "item_id": "item_normal_gacha_ticket", "quantity": 10 }
+  ],
+  "initial_building_levels": {
+    "control_room": 1,
+    "warehouse": 1,
+    "training_room": 1,
+    "alchemy_lab": 1,
+    "research_lab": 1
+  }
+}

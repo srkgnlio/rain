@@ -1,0 +1,13 @@
+{
+  "base_success_rate": 0.0,
+  "max_success_rate": 0.95,
+  "min_success_rate": 0.0,
+  "attribute_difficulty_divisor": 100,
+  "erosion_per_challenge": 1,
+  "rarity_coefficient": {
+    "R": 1.0,
+    "SR": 0.0,
+    "SSR": 0.0,
+    "UR": 0.0
+  }
+}

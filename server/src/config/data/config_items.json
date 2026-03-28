@@ -1,0 +1,11 @@
+{
+  "item_ling_coin": { "name": "灵币", "category": "资源", "stackable": true },
+  "item_yi_gan": { "name": "异感", "category": "资源", "stackable": true },
+  "item_breakthrough_material_tier1": { "name": "凡尘残片", "category": "资源", "stackable": true },
+  "item_breakthrough_material_tier2": { "name": "TODO_高级突破材料", "category": "资源", "stackable": true },
+  "item_normal_gacha_ticket": { "name": "普通招募券", "category": "贵重品", "stackable": true },
+  "item_token_R": { "name": "R级信物", "category": "信物", "stackable": true },
+  "item_token_SR": { "name": "SR级信物", "category": "信物", "stackable": true },
+  "item_token_SSR": { "name": "SSR级信物", "category": "信物", "stackable": true },
+  "item_token_UR": { "name": "UR级信物", "category": "信物", "stackable": true }
+}
